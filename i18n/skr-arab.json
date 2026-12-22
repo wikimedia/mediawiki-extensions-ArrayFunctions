@@ -1,0 +1,19 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"af-desc": "خالص پارسر فنکشنز دا مجموعہ ݙیندی ہے جیڑھے ایرے تے کم کریندن",
+	"af-error-incorrect-type": "پیرامیٹر <b>$3</b> (\"$4\") کیتے متوقع قسم <b>$1</b> کوں اصل قسم <b>$2</b> نال کائنی ملایا ونڄ سڳیا۔",
+	"af-error-incorrect-argument-count-at-least": "گھٹ توں گھٹ <b>$1</b> موقعی {{PLURAL:$1|پیرامیٹر}} متوقع ہئی، <b>$2</b> ݙتا ڳیا۔",
+	"af-error-incorrect-argument-count-at-most": "ودھ توں ودھ <b>$1</b> موقعی {{PLURAL:$1|پیرامیٹر}} متوقع ہئی، <b>$2</b> ݙتا ڳیا۔",
+	"af-error-missing-required-keyword-argument": "لوڑیندا کلیدی لفظ دلیل <b>$1</b> گم ہے۔",
+	"af-error-unexpected-keyword-argument": "غیر متوقع کلیدی لفظ دلیل <b>$1</b> ملیا۔",
+	"af-error-invalid-template-name": "ݙتا عنوان <b>$1</b> غلط ہے۔",
+	"af-error-template-does-not-exist": "ݙتا عنوان <b>$1</b> موجود کائنی۔",
+	"af-error-template-loop-detected": "<b>$1</b> دی توسیع سانچہ لوپ بݨیسی۔",
+	"af-error-max-template-depth-reached": "سانچہ گہرائی حد پڄ ڳئی۔",
+	"af-error-template-inclusion-denied": "سانچہ شامل کرݨ توں انکار تھیا۔",
+	"af-error-value-not-showable": "قدر <b>$1</b> ݙکھائی کائنی ونڄ سڳدی۔"
+}
