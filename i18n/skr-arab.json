@@ -1,0 +1,39 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"af-desc": "خالص پارسر فنکشنز دا مجموعہ ݙیندی ہے جیڑھے ایرے تے کم کریندن",
+	"af-config-foreach-iteration-limit": "تکراراں دی ودھ توں ودھ کل ڳݨتری جیڑھی #af_foreach کر سڳدے۔",
+	"af-config-max-range-size": "عنصراں دی ودھ توں ودھ ڳݨتری جیڑھی #af_range نال بݨایا ایرے رکھ سڳدے۔",
+	"af-config-max-pipeline-length": "پائپ لائن دی ودھ توں ودھ لمبائی۔",
+	"af-config-enable-error-tracking": "غلطیاں کوں اصل ArrayFunction پارسر فنکشن سݙاں تئیں ٹریک کرݨ تے پھیلاوݨ ہے یا کائنی۔ صرف اندرونی ورتݨ کیتے۔",
+	"af-error-category": "ArrayFunctions غلطیاں آلے صفحے",
+	"af-error-category-desc": "صفحے تے ArrayFunctions پارسر فنکشنز پروسیس کرݨ وچ غلطی تھئی۔",
+	"af-tracking-category": "ArrayFunctions ایکسٹینشن ورتیندے صفحے",
+	"af-tracking-category-desc": "صفحے وچ ArrayFunctions پارسر فنکشن شامل ہے۔",
+	"af-error": "ArrayFunctions (<b>#$1</b>): $2",
+	"af-nested-error": "$1<br/>&nbsp;&nbsp;... <b>#$3</b> دے پیرامیٹر <b>$2</b> وچ",
+	"af-error-incorrect-type": "پیرامیٹر <b>$3</b> (\"$4\") کیتے متوقع قسم <b>$1</b> کوں اصل قسم <b>$2</b> نال کائنی ملایا ونڄ سڳیا۔",
+	"af-error-incorrect-argument-count-at-least": "گھٹ توں گھٹ <b>$1</b> موقعی {{PLURAL:$1|پیرامیٹر}} متوقع ہئی، <b>$2</b> ݙتا ڳیا۔",
+	"af-error-incorrect-argument-count-at-most": "ودھ توں ودھ <b>$1</b> موقعی {{PLURAL:$1|پیرامیٹر}} متوقع ہئی، <b>$2</b> ݙتا ڳیا۔",
+	"af-error-missing-required-keyword-argument": "لوڑیندا کلیدی لفظ دلیل <b>$1</b> گم ہے۔",
+	"af-error-unexpected-keyword-argument": "غیر متوقع کلیدی لفظ دلیل <b>$1</b> ملیا۔",
+	"af-error-invalid-template-name": "ݙتا عنوان <b>$1</b> غلط ہے۔",
+	"af-error-template-does-not-exist": "ݙتا عنوان <b>$1</b> موجود کائنی۔",
+	"af-error-template-loop-detected": "<b>$1</b> دی توسیع سانچہ لوپ بݨیسی۔",
+	"af-error-max-template-depth-reached": "سانچہ گہرائی حد پڄ ڳئی۔",
+	"af-error-template-inclusion-denied": "سانچہ شامل کرݨ توں انکار تھیا۔",
+	"af-error-value-not-showable": "قدر <b>$1</b> ݙکھائی کائنی ونڄ سڳدی۔",
+	"af-error-range-zero-step": "قدم سائز 0 کائنی تھی سڳدا۔",
+	"af-error-max-range-size-exceeded": "ودھ توں ودھ رینج سائز توں ودھ ڳئے۔",
+	"af-error-foreach-iteration-limit-reached": "تکراراں دی ودھ توں ودھ ڳݨتری پڄ ڳئی ہے۔",
+	"af-error-max-pipeline-length-exceeded": "پائپ لائن دی ودھ توں ودھ لمبائی توں ودھ ڳئی ہے۔",
+	"limitreport-afforeachiterations": "#af_foreach تکرار دی گݨتری",
+	"limitreport-afforeachiterations-value": "$1/$2 تکراراں",
+	"limitreport-afrangesize": "سب توں وݙے #af_range دا سائز",
+	"limitreport-afpipelinelength": "سب توں لمبے #af_pipeline دی لمبائی",
+	"limitreport-afpipelinelength-value": "$1/$2 قدم",
+	"af-error-unknown-format": "فارمیٹ <b>$1</b> موجود کائنی۔"
+}
